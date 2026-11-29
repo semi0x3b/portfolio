@@ -1,4 +1,5 @@
-/* Shared portfolio variant of caru-ini/stack-diagram (MIT). */
+/* Shared portfolio variant of caru-ini/stack-diagram (MIT).
+   글자는 18px 이상: 사이트에서 1168px 폭(원본의 약 0.8배)으로 보여도 14px 이상이 되게 한다. */
 :root {
   color-scheme: light;
   --paper: #ffffff;
@@ -21,22 +22,22 @@ body { background: var(--paper); color: var(--ink); font-family: var(--font); }
 h1 { font-size: 30px; line-height: 1.25; letter-spacing: -0.035em; margin: 0; }
 .canvas { position: relative; width: 1400px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 24px 24px; }
 .group { position: absolute; border: 1px solid var(--line); background: var(--group); border-radius: var(--radius); }
-.g-label { position: absolute; left: 20px; top: 16px; font-size: 15px; font-weight: 600; color: var(--muted); }
-.node { position: absolute; width: 190px; text-align: center; }
+.g-label { position: absolute; left: 20px; top: 14px; font-size: 18px; font-weight: 600; color: var(--muted); }
+.node { position: absolute; width: 230px; text-align: center; }
 .tile { width: 64px; height: 64px; margin: 0 auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); display: grid; place-items: center; }
 .tile img { width: 38px; height: 38px; object-fit: contain; }
 .tile.dark { background: var(--ink); border-color: var(--ink); }
 .node.decision .tile { border: 2px solid var(--accent); }
-.name { font-size: 17px; line-height: 24px; font-weight: 700; margin-top: 8px; white-space: nowrap; }
-.role { font-size: 14px; line-height: 20px; color: var(--muted); margin-top: 2px; }
+.name { font-size: 21px; line-height: 28px; font-weight: 700; margin-top: 8px; white-space: nowrap; }
+.role { font-size: 18px; line-height: 24px; color: var(--muted); margin-top: 2px; }
 .name span, .role span { padding: 0 4px; background: var(--surface); border-radius: 3px; }
 .grouped .name span, .grouped .role span { background: var(--group); }
 svg.edges { position: absolute; inset: 0; width: 1400px; pointer-events: none; }
 .edge { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
 .edge.secondary { stroke: var(--muted); stroke-width: 1.6; }
 .edge.dashed { stroke: var(--muted); stroke-width: 1.6; stroke-dasharray: 6 5; }
-.edge-label { font-family: var(--font); font-size: 14px; fill: var(--muted); paint-order: stroke; stroke: var(--surface); stroke-width: 6; stroke-linejoin: round; }
-.legend { margin-top: 18px; display: flex; gap: 32px; color: var(--muted); font-size: 13px; line-height: 20px; }
+.edge-label { font-family: var(--font); font-size: 18px; fill: var(--muted); paint-order: stroke; stroke: var(--surface); stroke-width: 6; stroke-linejoin: round; }
+.legend { margin-top: 18px; display: flex; gap: 32px; color: var(--muted); font-size: 18px; line-height: 26px; }
 .legend span::before { content: ""; display: inline-block; width: 28px; margin-right: 8px; vertical-align: middle; border-top: 2px solid var(--accent); }
 .legend .secondary::before { border-color: var(--muted); }
 .legend .dashed::before { border-color: var(--muted); border-top-style: dashed; }

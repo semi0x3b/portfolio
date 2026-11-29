@@ -32,9 +32,10 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; /* 로고 semi; 에만 */
   --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;                  /* 본문 속 코드 */
 
-  /* 글자 크기 4단(2026-11-30 결정, DESIGN.md): 크기/행간 150% + 서체, 자간은 모두 -2% */
+  /* 글자 크기 5단(2026-11-30 결정, DESIGN.md): 크기/행간 150% + 서체, 자간은 모두 -2% */
   --t-title: 36px/1.5 var(--font-sans);     /* 페이지 제목(h1, 히어로), Bold */
-  --t-subtitle: 18px/1.5 var(--font-sans);  /* 섹션·사례·카드 제목, Bold */
+  --t-section: 24px/1.5 var(--font-sans);   /* 섹션 제목(자기소개·판단과 이유·회사명 등), Bold */
+  --t-subtitle: 18px/1.5 var(--font-sans);  /* 사례·카드·프로젝트 제목, Bold */
   --t-body: 16px/1.5 var(--font-sans);      /* 본문, Regular */
   --t-caption: 14px/1.5 var(--font-sans);   /* 캡션·표·메타, Regular */
   --ls: -0.02em;
@@ -69,5 +70,5 @@
 }
 /* 폰 폭: 제목만 줄이고 본문 16은 유지한다. */
 @media (max-width: 759px) {
-  :root { --t-title: 28px/1.5 var(--font-sans); }
+  :root { --t-title: 28px/1.5 var(--font-sans); --t-section: 22px/1.5 var(--font-sans); }
 }

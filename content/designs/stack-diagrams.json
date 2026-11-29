@@ -564,7 +564,7 @@
         ],
         "labelAt": [
           575,
-          590
+          576
         ]
       }
     ],
@@ -1153,7 +1153,7 @@
         "kind": "dashed",
         "labelAt": [
           830,
-          590
+          576
         ]
       },
       {
@@ -1340,7 +1340,7 @@
         "kind": "primary",
         "labelAt": [
           280,
-          590
+          576
         ]
       },
       {
@@ -1356,7 +1356,7 @@
         "kind": "secondary",
         "labelAt": [
           560,
-          590
+          578
         ]
       },
       {
@@ -1369,7 +1369,11 @@
         "from": "front",
         "to": "redis",
         "label": "캐시",
-        "kind": "secondary"
+        "kind": "secondary",
+        "labelAt": [
+          178,
+          584
+        ]
       },
       {
         "from": "job",
@@ -1619,7 +1623,7 @@
         "kind": "secondary",
         "labelAt": [
           280,
-          590
+          576
         ]
       },
       {
@@ -1648,7 +1652,7 @@
           ]
         ],
         "labelAt": [
-          680,
+          740,
           530
         ]
       },
@@ -1862,7 +1866,11 @@
         "from": "schedule",
         "to": "external",
         "label": "수집·알림",
-        "kind": "dashed"
+        "kind": "dashed",
+        "labelAt": [
+          196,
+          584
+        ]
       },
       {
         "from": "schedule",
@@ -1871,7 +1879,7 @@
         "kind": "dashed",
         "labelAt": [
           430,
-          590
+          576
         ]
       },
       {
@@ -1881,7 +1889,7 @@
         "kind": "secondary",
         "labelAt": [
           835,
-          590
+          576
         ]
       }
     ],
@@ -2279,7 +2287,11 @@
         "from": "client",
         "to": "stt",
         "label": "음성",
-        "kind": "primary"
+        "kind": "primary",
+        "labelAt": [
+          178,
+          304
+        ]
       },
       {
         "from": "client",
@@ -2323,7 +2335,11 @@
         "from": "stt",
         "to": "daglo",
         "label": "gRPC",
-        "kind": "primary"
+        "kind": "primary",
+        "labelAt": [
+          182,
+          584
+        ]
       },
       {
         "from": "stt",
@@ -2332,7 +2348,7 @@
         "kind": "secondary",
         "labelAt": [
           410,
-          595
+          581
         ]
       },
       {
@@ -2342,7 +2358,7 @@
         "kind": "dashed",
         "labelAt": [
           835,
-          595
+          581
         ]
       }
     ],
@@ -2501,7 +2517,7 @@
         "kind": "primary",
         "labelAt": [
           835,
-          595
+          581
         ]
       },
       {
@@ -2517,7 +2533,7 @@
         "kind": "secondary",
         "labelAt": [
           280,
-          595
+          581
         ]
       }
     ],

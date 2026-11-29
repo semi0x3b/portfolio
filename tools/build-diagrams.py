@@ -24,7 +24,7 @@ def icon_uri(icons, name):
 def anchor(node, side):
     x, y = node["x"], node["y"]
     return {"right": (x + 38, y + 32), "left": (x - 38, y + 32),
-            "top": (x, y - 6), "bottom": (x, y + 124)}[side]
+            "top": (x, y - 6), "bottom": (x, y + 150)}[side]
 
 
 def path_points(edge, nodes):
@@ -65,19 +65,24 @@ def render(diagram, icons, css):
         kind = edge.get("kind", "primary")
         paths.append(f'<path class="edge {kind}" data-edge="{i}" d="{commands}" marker-end="url(#arrow)"/>')
         if label := edge.get("label"):
+            text_anchor = "middle"
             if "labelAt" in edge:
                 x, y = edge["labelAt"]
             else:
                 p, q = max(zip(points, points[1:]), key=lambda pair: abs(pair[0][0]-pair[1][0])+abs(pair[0][1]-pair[1][1]))
-                x, y = ((p[0]+q[0])/2, (p[1]+q[1])/2 - 10) if p[1] == q[1] else (p[0]+32, (p[1]+q[1])/2)
-            paths.append(f'<text class="edge-label" data-edge="{i}" x="{x}" y="{y}" text-anchor="middle">{esc(label)}</text>')
+                if p[1] == q[1]:
+                    x, y = (p[0]+q[0])/2, (p[1]+q[1])/2 - 10
+                else:
+                    # 세로 선의 라벨은 선 오른쪽에서 시작해 글자가 길어도 선을 덮지 않는다.
+                    x, y, text_anchor = p[0]+12, (p[1]+q[1])/2 + 6, "start"
+            paths.append(f'<text class="edge-label" data-edge="{i}" x="{x}" y="{y}" text-anchor="{text_anchor}">{esc(label)}</text>')
     node_markup = []
     for node in nodes.values():
         grouped = any(g["x"] < node["x"] < g["x"]+g["w"] and g["y"] < node["y"] < g["y"]+g["h"] for g in diagram.get("groups", []))
         classes = "node" + (" decision" if node.get("decision") else "") + (" grouped" if grouped else "")
         tile_class = "tile dark" if node["icon"] == "jitsi" else "tile"
         role = "<br>".join(esc(line) for line in node["role"].split("\n"))
-        node_markup.append(f'<div class="{classes}" data-id="{esc(node["id"])}" style="left:{node["x"]-95}px;top:{node["y"]}px">'
+        node_markup.append(f'<div class="{classes}" data-id="{esc(node["id"])}" style="left:{node["x"]-115}px;top:{node["y"]}px">'
                            f'<div class="{tile_class}"><img src="{icon_uri(icons, node["icon"])}" alt=""></div>'
                            f'<div class="name"><span>{esc(node["label"])}</span></div><div class="role"><span>{role}</span></div></div>')
     kinds = {edge.get("kind", "primary") for edge in diagram["edges"]}

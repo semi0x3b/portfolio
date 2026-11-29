@@ -8,7 +8,7 @@
       "alt": "웹·소켓·미디어·녹화 경로를 나누고, STT 결과를 AI 학습 기능으로 연결한 구성입니다.",
       "image": "assets/designs/campfire-architecture.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "alex-architecture",
@@ -17,7 +17,7 @@
       "alt": "강의 STT, 인덱서, 청킹과 임베딩, pgvector, 질문 정규화, 검색 전략, 개인 메모리, 답변 생성과 대화 기록의 연결 구조.",
       "image": "assets/designs/alex-architecture.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "alex-response-flow",
@@ -26,7 +26,7 @@
       "alt": "질문 수신과 분류 후 즉시 응답 또는 자료·메모리 조회로 분기하며, 자료 없는 요약은 생성 중단, 나머지는 답변 생성과 기록으로 이어지는 흐름.",
       "image": "assets/designs/alex-response-flow.png",
       "width": 2896,
-      "height": 2612
+      "height": 2624
     },
     {
       "id": "alex-lion-design",
@@ -35,7 +35,7 @@
       "alt": "기존 질문 분류, RAG, 답변 LLM 구조와, 일반 LLM 응답 및 수업 맥락 읽기 API로 나눈 LION v2 설계를 비교한 그림.",
       "image": "assets/designs/alex-lion-design.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "lms-architecture",
@@ -44,7 +44,7 @@
       "caption": "두 서비스의 웹과 운영 화면을 공통 인증, 학습·결제·AI API에 연결했습니다.",
       "alt": "두 서비스의 웹과 운영 화면을 공통 인증, 학습·결제·AI API에 연결했습니다.",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "liveroom-classchat-architecture",
@@ -53,7 +53,7 @@
       "caption": "라이브룸의 입장·미디어·녹화·STT 처리 경로와 학습 기능의 관계를 정리한 구성입니다.",
       "alt": "라이브룸의 입장·미디어·녹화·STT 처리 경로와 학습 기능의 관계를 정리한 구성입니다.",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "future-resume-architecture",
@@ -62,7 +62,7 @@
       "alt": "지원자와 운영자 API, 내부 이벤트, 생성 워커, OpenAI API, 검수 정책과 현재 이력서 저장의 연결 구조.",
       "image": "assets/designs/future-resume-architecture.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "future-resume-plan-user-flow",
@@ -71,7 +71,7 @@
       "alt": "미래이력서 진입 후 로그인과 본인 여부, 열람 상태, 합격 결과를 확인하고 안내·재지원·고용24 신청으로 이어지는 사용자 흐름.",
       "image": "assets/designs/future-resume-plan-user-flow.png",
       "width": 2896,
-      "height": 3332
+      "height": 3344
     },
     {
       "id": "future-resume-plan-admin-flow",
@@ -80,7 +80,7 @@
       "alt": "지원 완료 후 템플릿 확인, 생성과 자동 검수, 실패·재시도, 합불 확정과 노출, 열람과 전환 집계로 이어지는 운영자 흐름.",
       "image": "assets/designs/future-resume-plan-admin-flow.png",
       "width": 2896,
-      "height": 3692
+      "height": 3704
     },
     {
       "id": "ats-architecture",
@@ -89,7 +89,7 @@
       "alt": "지원자·기업 API와 운영자 API를 나누고, 채용 데이터·캐시·정기 작업·알림을 연결했습니다.",
       "image": "assets/designs/ats-architecture.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "saas-architecture",
@@ -98,7 +98,7 @@
       "alt": "지원자·운영자 API와 배치를 분리하고, 파일 직접 업로드와 PgBouncer·PostgreSQL 연결을 구성했습니다.",
       "image": "assets/designs/saas-architecture.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "community-architecture",
@@ -107,7 +107,7 @@
       "caption": "커뮤니티·운영자 API를 나누고, 캐시·채팅과 모집 마감·수집·내보내기 작업을 연결했습니다.",
       "alt": "커뮤니티·운영자 API를 나누고, 캐시·채팅과 모집 마감·수집·내보내기 작업을 연결했습니다.",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "animal-league-architecture",
@@ -116,7 +116,7 @@
       "caption": "참가자·운영자 API와 작업 실행 경로를 나누고, 데이터 저장과 Kubernetes 배포를 연결한 구성입니다.",
       "alt": "참가자·운영자 API와 작업 실행 경로를 나누고, 데이터 저장과 Kubernetes 배포를 연결한 구성입니다.",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "likelion-platform-architecture",
@@ -125,7 +125,7 @@
       "alt": "강의 탐색·부트캠프 지원·수업·취업지원의 흐름과 고객사별 B2B LMS의 독립 운영 관계입니다.",
       "image": "assets/designs/likelion-platform-architecture.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     },
     {
       "id": "oke-platform",
@@ -134,7 +134,7 @@
       "alt": "GitHub Actions의 이미지 빌드부터 ArgoCD 배포, Kubernetes·OKE 운영으로 이어지는 흐름입니다.",
       "image": "assets/designs/oke-platform.png",
       "width": 2896,
-      "height": 2052
+      "height": 2064
     }
   ],
   "services": [

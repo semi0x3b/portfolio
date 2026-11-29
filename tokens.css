@@ -32,22 +32,12 @@
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; /* 로고 semi; 에만 */
   --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;                  /* 본문 속 코드 */
 
-  /* 글자 크기: 크기/줄간격 + 서체, 자간은 --ls-* */
-  --t-display1: 56px/72px var(--font-sans);      --ls-display1: -0.0319em;
-  --t-display2: 40px/52px var(--font-sans);      --ls-display2: -0.0282em;
-  --t-title1: 32px/44px var(--font-sans);        --ls-title1: -0.0253em;
-  --t-title2: 28px/38px var(--font-sans);        --ls-title2: -0.0236em;
-  --t-title3: 24px/32px var(--font-sans);        --ls-title3: -0.023em;
-  --t-heading1: 22px/30px var(--font-sans);      --ls-heading1: -0.0194em;
-  --t-heading2: 20px/28px var(--font-sans);      --ls-heading2: -0.012em;
-  --t-headline1: 18px/26px var(--font-sans);     --ls-headline1: -0.002em;
-  --t-body1: 16px/24px var(--font-sans);         --ls-body1: 0.0057em;
-  --t-body1-reading: 16px/26px var(--font-sans); --ls-body1-reading: 0.0057em;
-  --t-body2: 15px/22px var(--font-sans);         --ls-body2: 0.0096em;
-  --t-label1: 14px/20px var(--font-sans);        --ls-label1: 0.0145em;
-  --t-label2: 13px/18px var(--font-sans);        --ls-label2: 0.0194em;
-  /* 예외: 긴 한글 문단(2026-10-30 결정) */
-  --t-reading: 18px/1.75 var(--font-sans);       --ls-reading: -0.002em;
+  /* 글자 크기 4단(2026-11-30 결정, DESIGN.md): 크기/행간 150% + 서체, 자간은 모두 -2% */
+  --t-title: 36px/1.5 var(--font-sans);     /* 페이지 제목(h1, 히어로), Bold */
+  --t-subtitle: 18px/1.5 var(--font-sans);  /* 섹션·사례·카드 제목, Bold */
+  --t-body: 16px/1.5 var(--font-sans);      /* 본문, Regular */
+  --t-caption: 14px/1.5 var(--font-sans);   /* 캡션·표·메타, Regular */
+  --ls: -0.02em;
 
   /* 굵기: 역할마다 하나 */
   --fw-regular: 400;   /* 본문, 메타 */
@@ -71,9 +61,13 @@
 
   /* 모양 */
   --radius-card: 12px;
-  --radius-button: 10px;
+  --radius-button: 4px;  /* 네모에 가깝게 */
   --radius-small: 4px;   /* 본문 코드, 그래프 막대 */
   --page-width: 1200px;
   --content-width: 760px;
   --gutter: clamp(20px, 4vw, 40px);
+}
+/* 폰 폭: 제목만 줄이고 본문 16은 유지한다. */
+@media (max-width: 759px) {
+  :root { --t-title: 28px/1.5 var(--font-sans); }
 }
